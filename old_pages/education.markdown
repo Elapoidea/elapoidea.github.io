@@ -1,4 +1,4 @@
----
+<!-- ---
 layout: page
 title: Education
 permalink: /education/
@@ -61,7 +61,7 @@ permalink: /education/
       <td>Hyperreals, TDA</td>
     </tr>
     <tr class="degree-separator">
-        <td rowspan="2">Bachelor's of Science in Mathematics, UT Dallas<br><small>[2025–2026]</small></td>
+        <td rowspan="4">Bachelor's of Science in Mathematics, UT Dallas<br><small>[2025–2026]</small></td>
         <td>Fall</td>
         <td> 
             Topology,<br>
@@ -70,19 +70,37 @@ permalink: /education/
             Advanced Calculus
         </td>
         <td>Hyperreals</td>
-        <tr>
-        <td rowspan="1">2026</td>
+      <tr>
+        <td rowspan="3">2026</td>
           <td>Spring</td>
           <td>
             Mathematical Analysis 2, <br>
             Abstract Algebra 2, <br>
             Differential Geometry
           </td>
-          <td>Hyperreals,<br> Knot Theory,<br> Number Theory</td>
-        </tr>
+        <td>Hyperreals,<br> Knot Theory,<br> Number Theory</td>
+      </tr>
+      <tr>
+        <td>Summer</td>
+        <td>
+          Concepts of Calculus, <br>
+          Unknown UL Elective
+        </td>
+        <td rowspan="2">Class Field Theory</td>
+      </tr>
+      <tr>
+        <td>Fall</td>
+        <td>
+          Complex Analysis, <br>
+          Numerical Analysis, <br>
+          Probability, <br>
+          Number Theory, <br>
+          Unknown UL Elective
+        </td>
+      </tr>
     </tr>
   </tbody>
 </table>
 
 
-
+ -->

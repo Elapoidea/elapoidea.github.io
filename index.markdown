@@ -5,6 +5,12 @@
 layout: home
 ---
 
-Greetings. My name is Asher Grizzaffi. I am an undergraduate student majoring in mathematics currently studying at the University of Texas at Dallas. I transferred from Collin College, where I was the founder and president of the Chess Club, and where I was nominated as president of the Math Club and Mu Alpha Theta on several occasions. During my time at Collin, I also collaborated with Dr. Dustin Potter to write and (hopefully soon) publish a mathematical paper in nonstandard analysis. 
+Greetings. My name is Asher Grizzaffi. I recently graduated from the University of Texas at Dallas with a Bachelor's degree in mathematics. Before that, I was at Collin College where I was the founder and president of the Collin Chess Club, as well as the consultant to the Collin Math Club and Mu Alpha Theta. Starting at Collin and continuing to this day, I collaborated with Dr. Dustin Potter to write and (hopefully soon) publish a paper related to model theory and nonstandard analysis, putting emphasis on introducing these subjects to the undergraduate through an accessible approach to ultrapowers. [A liminal draft is available here.](documents/HyperrealsPublic.pdf)
 
-I am now taking Analysis 2, Algebra 2, and Differential Geometry at UTD. As I am finishing up my paper with Dr. Potter, I have begun two new research projects in Knot Theory and Analytic Number Theory at UTD. I anticipate that this my last difficult semester before I graduate at the end of the year, so my goal is to use my time with research and my free time to begin building some amount of expertise in more specialized areas of mathematics.
+More recently, I also studied algebraic geometry and algebraic number theory under the guidance of Dr. Carlos Arreche at UTD. In particular, I investigated the connection of these subjects with logic and model theory, ultimately leading to a paper covering some of Weissauer's nonstandard methods in Hilbertian fields. 
+
+I have the luxury of using Spring and Summer 2027 as a gap semester before I, hopefully, begin my graduate work in the fall. My ongoing self-directed learning includes model theory and set theory, with particular emphasis on its connections to algebra and category theory. Continuing from my project with Dr. Arreche, I am reading further about field arithmetic and I am renewing my studies in class field theory. Parallel to these pursuits, I am also reading on the interplay of algebraic topology and category theory. 
+
+If you would like to talk, about mathematics or otherwise, please reach out!
+
+

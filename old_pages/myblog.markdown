@@ -1,4 +1,4 @@
----
+<!-- ---
 layout: page
 title: Blog
 permalink: /myblog/
@@ -27,4 +27,4 @@ permalink: /myblog/
     {%- endif -%}
   </li>
   {%- endfor -%}
-</ul>
+</ul> -->

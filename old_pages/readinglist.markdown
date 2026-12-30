@@ -1,4 +1,4 @@
----
+<!-- ---
 layout: page
 title: Reading List
 permalink: /readinglist/
@@ -9,4 +9,4 @@ nav: true
     <div id="reading-list"></div>
 </main>
 
-<script src="../assets/js/readinglist.js"></script>
+<script src="../assets/js/readinglist.js"></script> -->

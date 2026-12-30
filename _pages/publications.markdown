@@ -5,4 +5,5 @@ permalink: /publications/
 nav: true
 ---
 
-"A Constructive Path to the Hyperreal Numbers from Sequences of Naturals," Asher Grizzaffi, Dr. Dustin Potter, hopefully published soon.
+[A Gateway to Model Theory via Ultrapowers](documents/HyperrealsPublic.pdf), Asher Grizzaffi, Dr. Dustin Potter, hopefully finished and submitted soon.
+

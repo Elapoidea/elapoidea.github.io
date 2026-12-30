@@ -9,21 +9,11 @@
     {"title": "Model Theory", "author": "C.C. Chang, H.J. Keisler"},
     {"title": "A Course on Basic Model Theory", "author": "Haimanti Sarbadhikari, Shashi Mohan Srivastava"},
     {"title": "An Invitation to Mathematical Logic", "author": "David Marker"},
-    {"title": "Universal Algebra", "author": "Clifford Bergman"}
-  ],
-  "Spring 2026 Classes": {
-    "Algebra 2": [
-      {"title": "Basic Abstract Algebra", "author": "Robert B. Ash"},
-      {"title": "Group Theory", "author": "W. R. Scott"},
-      {"title": "Algebra", "author": "Serge Lang"}
-    ],
-    "Analysis 2": [
-      {"title": "Introduction to Calculus and Analysis", "author": "Richard Courant, Fritz John"},
-      {"title": "Principles of Mathematical Analysis", "author": "Walter Rudin"},
-      {"title": "An Introduction to Analysis", "author": "William R. Wade"}
-    ],
-    "Differential Geometry": [
-      {"title": "Elementary Differential Geometry", "author": "Barrett O'Neill"}
-    ]
-  }
+    {"title": "Categories for the Working Mathematician", "author": "Saunders Mac Lane"},
+    {"title": "Lectures on the Hyperreals", "author": "Robert Goldblatt"},
+    {"title": "Nonstandard Methods in Ramsey Theory and Combinatorial Number Theory", "author": "Mauro Di Nasso, et. al."},
+    {"title": "Combinatorial Set Theory", "author": "Lorenz J. Halbeisen"},
+    {"title": "Model Theory in Algebra, Analysis, and Arithmetic", "author": "Lou van den Dries, et. al."},
+    {"title": "Model Theory: The Algebraic Basics", "author": "Davide Rizza"}
+  ]
 }
